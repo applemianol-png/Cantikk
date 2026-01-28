@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthdayy Yahh Cantikk</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #fff1f5, #f0f7ff);
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 36px 40px;
+      border-radius: 18px;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.08);
+      max-width: 440px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: cardIn 1.4s ease forwards;
+    }
+
+    h2 {
+      color: #ff7a9c;
+      margin-bottom: 20px;
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+      animation-delay: 0.8s;
+    }
+
+    p {
+      color: #444;
+      font-size: 15.5px;
+      line-height: 1.75;
+      margin: 14px 0;
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    p:nth-of-type(1) { animation-delay: 1.2s; }
+    p:nth-of-type(2) { animation-delay: 1.6s; }
+    p:nth-of-type(3) { animation-delay: 2s; }
+    p:nth-of-type(4) { animation-delay: 2.4s; }
+
+    .gift {
+      animation: pulse 1.6s ease-in-out infinite;
+    }
+
+    .from {
+      margin-top: 26px;
+      font-size: 14px;
+      color: #777;
+      opacity: 0;
+      animation: fadeUp 1s ease forwards;
+      animation-delay: 2.8s;
+    }
+
+    @keyframes cardIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.04);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Happy Birthdayy Yahh Cantikk 🎂🎉</h2>
+
+    <p>
+      Semoga hari ini kamu ngerasa disayang 🤍  
+      ngerasa ditemani ✨  
+      dan ngerasa cukup dengan apa yang kamu punya sekarang 🌷
+    </p>
+
+    <p>
+      Semoga kamu selalu sehat 💫  
+      hatinya tenang 🌿  
+      dan langkahmu dimudahkan,  
+      bahkan di hari-hari yang lagi capek sekalipun 🤍
+    </p>
+
+    <p>
+      Di umur yang baru ini 🌸  
+      semoga banyak hal baik datang ke kamu,  
+      dengan cara yang sederhana tapi berarti ✨
+    </p>
+
+    <p class="gift">
+      Oh iya cantikk 💐  
+      kamu mau kado dari aku nggak? 🎁
+    </p>
+
+    <div class="from">
+      Dari aku, yang tulus doain kamu 🤍✨
+    </div>
+  </div>
+</body>
+</html>
